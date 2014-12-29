@@ -26,3 +26,7 @@ ndk-build
 ```
 
 *  To install it, use the usual `adb install -r build/outputs/apk/app-debug.apk`
+
+If you do everything right, you should be able to see something like the following screenshot on your phone/tablet
+
+![screenshot](http://i.imgur.com/5ITzRkA.png)
