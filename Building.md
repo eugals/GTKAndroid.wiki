@@ -9,6 +9,7 @@ On Windows Python2.7 can be found inside NDK distribution: %NDK_ROOT%/prebuilt/w
 
 4. Now you can build a test application sitting in "app" subdirectory.
 Replace it with your own code, or modify your `Android.mk` to look like:
+
 `LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
