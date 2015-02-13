@@ -1,6 +1,6 @@
 In order to build a GTK-based application for Android, you should:
 
-1. Download [Android Studio](http://developer.android.com/sdk/index.html)/SDK and [Android NDK](https://developer.android.com/tools/sdk/ndk/index.html) (version r10c is recommended, r10d causes crashes in _cairo_ sometimes)
+1. Download [Android Studio](http://developer.android.com/sdk/index.html)/SDK and [Android NDK](https://developer.android.com/tools/sdk/ndk/index.html) 
 
 2. pull the latest sources from [this repo](https://github.com/eugals/GTKAndroid)
 
