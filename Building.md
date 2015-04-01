@@ -24,6 +24,7 @@ cd app
 ndk-build
 ../gradlew
 ```
+Use `ndk-build NDK_DEBUG=1` and `../gradlew assembleDebug` if you want a debug version.
 
 *  To install it, use the usual `adb install -r build/outputs/apk/app-debug.apk`
 
