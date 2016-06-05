@@ -1,12 +1,14 @@
 In order to build a GTK-based application for Android, you should:
 
-1. Download [Android Studio](http://developer.android.com/sdk/index.html)/SDK and [Android NDK](https://developer.android.com/tools/sdk/ndk/index.html) 
+1. Download and install [Android Studio](http://developer.android.com/sdk/index.html)/SDK
 
-2. pull the latest sources from [this repo](https://github.com/eugals/GTKAndroid)
+2. Download and install [Android NDK](https://developer.android.com/tools/sdk/ndk/index.html) 
 
-3. run `python clibs/getLibs.py`. This command downloads all the necessary library sources from their original locations. (_On **Windows** Python2.7 can be found inside NDK distribution: %NDK_ROOT%/prebuilt/windows-x86_64/bin/python2.7.exe_)
+3. pull the latest sources from [this repo](https://github.com/eugals/GTKAndroid)
 
-4. Now you can build a test application sitting in "app" subdirectory.
+4. run `python clibs/getLibs.py`. This command downloads all the necessary library sources from their original locations. (_On **Windows** Python2.7 can be found inside NDK distribution: %NDK_ROOT%/prebuilt/windows-x86_64/bin/python2.7.exe_)
+
+5. Now you can build a test application sitting in "app" subdirectory.
 Replace it with your own code, or modify your `Android.mk` to look like
 ```
 LOCAL_PATH := $(call my-dir)
@@ -21,10 +23,10 @@ include <path to GTKAndroid snapshot>/clibs/gtk/build-gtk-shared-library.mk
 * To build this demo application run
 ```
 cd app
-ndk-build
-../gradlew
+ndk-build NDK_DEBUG=1
+../gradlew assembleDebug
 ```
-Use `ndk-build NDK_DEBUG=1` and `../gradlew assembleDebug` if you want a debug version.
+Skip `NDK_DEBUG=1` and `assembleDebug` for the release version.
 
 *  To install it, use the usual `adb install -r build/outputs/apk/app-debug.apk`
 
